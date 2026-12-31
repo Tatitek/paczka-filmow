@@ -1,0 +1,65 @@
+PACZKA FILMÓW: YOUTUBE I HISTORYJKI 3D Z CLAUDE CODE
+Zrobił: Tatitek, youtube.com/@tatitek
+
+CO TO ROBI
+1. FILMY: wrzucasz nagranie, piszesz "zmontuj", a Claude tnie film,
+   dodaje napisy, miniaturkę i opis.
+2. HISTORYJKI 3D: piszesz pomysł (albo prosisz o pomysł), a Claude robi
+   animowany film z postaciami i miasteczkiem. Bez żadnego nagrania.
+
+CZEGO POTRZEBUJESZ
+- komputer z Windows 10 lub 11
+- aplikacja Claude z dostępem do Claude Code (sprawdź na claude.com, jaki plan go ma)
+- ffmpeg, darmowy
+- Blender, darmowy, tylko do historyjek 3D (przyda się karta graficzna)
+Claude pomoże Ci zainstalować ffmpeg i Blendera.
+Żaden program do montażu NIE jest potrzebny. Ale jeśli masz CapCut,
+DaVinci Resolve, Premiere albo After Effects, Claude przygotuje film pod niego.
+
+START
+1. Rozpakuj paczkę, np. do folderu Dokumenty. Nie uruchamiaj jej ze środka ZIP-a.
+2. Otwórz aplikację Claude, wejdź w kartę Code i zacznij nową sesję.
+3. Wybierz rozpakowany folder paczki (ten, w którym jest ten plik).
+   Może się nazywać "Paczka filmów" albo "paczka-filmow-main".
+4. Napisz: cześć, zaczynamy
+   Claude zapyta o Twój kanał i sprawdzi, czego brakuje na komputerze.
+
+FILM Z NAGRANIA
+5. Wrzuć nagranie do folderu "Filmy do montażu".
+   Kilka nagrań do jednego filmu? Włóż je razem do podfolderu.
+6. Napisz: zmontuj mi ten film na YouTube
+
+HISTORYJKA 3D
+5. Napisz: wymyśl mi historyjkę 3D
+   albo podaj swój pomysł, np. "miasto, w którym rośniesz od miłych słów"
+6. Wybierz pomysł. Claude napisze tekst i pokaże obrazki ze scen.
+7. Nagraj głos telefonem i wrzuć do "Filmy do montażu" albo poproś o głos próbny.
+
+KONIEC (w obu przypadkach)
+8. Obejrzyj podgląd i pisz, co poprawić. Gdy jest dobrze, napisz: renderuj
+9. Gotowy film czeka w folderze "Zmontowane filmy".
+
+CO MOŻESZ PISAĆ
+- "napisy niżej i większe"
+- "wytnij ciszę i pomyłki"
+- "zamaż mój e-mail"
+- "zrób miniaturkę i opis"
+- "przygotuj mi to pod CapCut" albo "pod DaVinci Resolve"
+- "zrób shortsa, który promuje ten film"
+- "zrób mi własną postać z niebieską koszulką i czarnymi włosami"
+- "dodaj scenę w nocy, w której wszyscy tańczą"
+
+WARTO WIEDZIEĆ
+- Twoje oryginalne nagrania zostają bez zmian.
+- Claude nie słyszy dźwięku, więc zawsze odsłuchaj film przed wrzuceniem.
+- Obejrzyj cały film i sprawdź, czy nie widać prywatnych rzeczy. Claude może coś przeoczyć.
+- Długie filmy zużywają więcej limitu. Zacznij od czegoś krótkiego.
+- Historyjka 3D renderuje się na Twoim komputerze. Na słabszym potrwa dłużej.
+- Folder .claude ma kropkę na początku nazwy. Nie zmieniaj jej, bo instrukcje przestaną działać.
+
+ZASADY MOŻESZ ZMIENIĆ
+Otwórz CLAUDE.md w Notatniku albo napisz: "dopisz do zasad, że..."
+
+Paczka jest darmowa. Możesz jej używać także w filmach, na których zarabiasz.
+Nie sprzedawaj samej paczki.
+To nie jest oficjalny produkt Anthropic ani YouTube.
