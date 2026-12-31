@@ -12,7 +12,7 @@ Wynik to `postacie/<nazwa>.blend`. W historyjce używasz jej tak samo jak gotowy
    Najlepszy screen: postać z przodu, cała, stoi prosto, jasne światło.
 2. **Obejrzyj screen** i wypisz: fryzura, skóra, bluzka, spodnie, buty, wzory, tatuaże, dodatki. Odczytaj punkty w pikselach od lewego górnego rogu. Sprawdź prawdziwy rozmiar pliku, bo podgląd może być zmniejszony.
 3. **Opis** w `Projekty/<nazwa>/postac.json`, wzór w `szablony/postac_przyklad.json`.
-4. **Uruchom** w folderze paczki (ścieżkę do Blendera znajdź w `Program Files\Blender Foundation`):
+4. **Uruchom** w folderze paczki (ścieżkę do `blender.exe` pokaże `narzedzia/pobierz.ps1 -Co blender`, a gdy Blendera nie ma, sam go pobierze):
    `blender.exe -b --factory-startup -P postacie/ze_screena.py -- Projekty/<nazwa>/postac.json`
    Ponowne uruchomienie po poprawkach: dopisz `--nadpisz`.
 5. **Porównaj** w `<nazwa>_podglad.png`: po lewej screen, dalej przód, skos, bok i tył. Popraw, co się nie zgadza, i dopiero wtedy pokaż twórcy.
