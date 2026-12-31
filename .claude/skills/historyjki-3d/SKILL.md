@@ -44,7 +44,7 @@ Po zmianie ujęć zawsze podaj nowy folder (`proba2`, `podglad2`), bo gotowe kla
 | `czas` | najkrótszy czas ujęcia w sekundach |
 
 Pola postaci:
-- `kto`: nazwa pliku z `postacie/`: franek, kacper, marek, ola, olek, zuzia, babcia
+- `kto`: nazwa pliku z `postacie/`: franek, kacper, marek, ola, olek, zuzia, babcia albo własna
 - `x`, `y`: miejsce. x w prawo, y w głąb. Rynek ma od -4 do 4 w obu kierunkach. Między postaciami zostaw co najmniej 1.
 - `obrot`: 0 = patrzy w kamerę, dodatni = w prawo ekranu
 - `ruch`: stoi, mowi, smieje, macha, idzie, biegnie, skacze, boi, tanczy, wskazuje, siedzi, lezy
@@ -53,7 +53,7 @@ Pola postaci:
 - `skala`: rozmiar, np. `1.5`, albo `[1, 2]`, gdy postać rośnie w trakcie
 
 ## Własna postać
-`postacie/przebierz.py` robi nową z gotowej: inne kolory skóry, koszulki, spodni i włosów. Sposób użycia jest na górze pliku. Zaproponuj to na początku, bo kanał z własnym bohaterem łatwiej zapamiętać. Pokaż obrazek przed użyciem.
+**Twórca ma screena swojego skina:** wczytaj skill `postac-ze-screena`. **Nie ma:** `postacie/przebierz.py` robi nową z gotowej: inne kolory skóry, koszulki, spodni i włosów. Sposób użycia jest na górze pliku. Zaproponuj to na początku, bo kanał z własnym bohaterem łatwiej zapamiętać. Pokaż obrazek przed użyciem.
 
 ## Pilnuj
 - Zmiana ujęcia co 1,5–4 s, dwa kolejne nigdy z tym samym planem i kątem.
