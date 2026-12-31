@@ -7,6 +7,8 @@ description: Pionowe historyjki 3D z klockowymi postaciami, narratorem i napisam
 
 Cały film opisujesz w jednym pliku `ujecia.json`. Skrypt robi z niego obraz, ruch, kamerę, napisy i dźwięk.
 
+**Najpierw** uruchom w tle `narzedzia/pobierz.ps1`. Sprawdzi, czy są ffmpeg i Blender, i pobierze to, czego brakuje. Nie czekaj na niego, w tym czasie wymyślaj pomysł i tekst.
+
 ## Kolejność
 1. **Pomysł.** Jeśli twórca go nie ma, zaproponuj trzy, każdy w jednym zdaniu, i wskaż najlepszy. Dobry pomysł to **jedna dziwna zasada świata**, którą widać na obrazku: „telefon ładuje się, gdy ktoś się śmieje”, „rośniesz od miłych słów”, „każde kłamstwo robi się coraz cięższym plecakiem”. Wymyślaj własne, nie przerabiaj cudzych filmów.
 2. **Tekst** według `szablony/scenariusz.txt`: 10–25 krótkich zdań, 30–60 s. Pokaż i poczekaj na „ok”.
