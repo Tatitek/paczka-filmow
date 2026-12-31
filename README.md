@@ -2,7 +2,16 @@
 
 Filmy na YouTube i historyjki 3D robione z Claude Code. Zrobił [Tatitek](https://www.youtube.com/@tatitek).
 
-## [⬇️ Pobierz paczkę (ZIP)](https://github.com/Tatitek/paczka-filmow/archive/refs/heads/main.zip)
+## ⬇️ Pobierz swoją wersję
+
+| Program | Pobierz |
+|---|---|
+| CapCut | [Paczka_filmow_CapCut.zip](https://github.com/Tatitek/paczka-filmow/releases/latest/download/Paczka_filmow_CapCut.zip) |
+| DaVinci Resolve | [Paczka_filmow_DaVinci_Resolve.zip](https://github.com/Tatitek/paczka-filmow/releases/latest/download/Paczka_filmow_DaVinci_Resolve.zip) |
+| Premiere Pro i After Effects | [Paczka_filmow_Premiere_i_After_Effects.zip](https://github.com/Tatitek/paczka-filmow/releases/latest/download/Paczka_filmow_Premiere_i_After_Effects.zip) |
+| Nie mam programu albo nie wiem | [Paczka_filmow_WSZYSTKO.zip](https://github.com/Tatitek/paczka-filmow/releases/latest/download/Paczka_filmow_WSZYSTKO.zip) |
+
+Każda wersja robi filmy z nagrań i historyjki 3D. Różni się tylko instrukcją do programu. Wszystkie wydania, także starsze, są w [Releases](https://github.com/Tatitek/paczka-filmow/releases).
 
 ## Co robi
 - **Film z nagrania:** wrzucasz nagranie, piszesz „zmontuj”, a Claude tnie film, dodaje napisy, miniaturkę i opis.
@@ -14,11 +23,11 @@ Filmy na YouTube i historyjki 3D robione z Claude Code. Zrobił [Tatitek](https:
 - darmowy ffmpeg
 - darmowy Blender, tylko do historyjek 3D
 
-Program do montażu nie jest potrzebny. Jeśli wolisz swój, paczka ma instrukcje dla **CapCut**, **DaVinci Resolve**, **Premiere Pro** i **After Effects**.
+Program do montażu nie jest potrzebny. Bez niego Claude złoży film w ffmpeg.
 
 ## Jak zacząć
-1. Kliknij link wyżej albo zielony przycisk **Code → Download ZIP** i rozpakuj plik.
-2. W aplikacji Claude otwórz kartę Code i wybierz rozpakowany folder `paczka-filmow-main`.
+1. Pobierz swoją wersję z tabeli i rozpakuj ZIP. Zielony przycisk **Code → Download ZIP** też działa, daje wersję ze wszystkim.
+2. W aplikacji Claude otwórz kartę Code i wybierz rozpakowany folder paczki.
 3. Napisz: **cześć, zaczynamy**
 
 Reszta jest w pliku [ZACZNIJ_TUTAJ.txt](ZACZNIJ_TUTAJ.txt).
