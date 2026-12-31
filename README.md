@@ -21,8 +21,9 @@ Każda wersja robi filmy z nagrań i historyjki 3D. Różni się tylko instrukcj
 ## Czego potrzebujesz
 - Windows 10 lub 11
 - aplikacja Claude z dostępem do Claude Code
-- darmowy ffmpeg
-- darmowy Blender, tylko do historyjek 3D
+- ok. 3 GB wolnego miejsca
+
+Darmowe programy **ffmpeg** i **Blender** Claude pobiera sam z oficjalnych stron do folderu `narzedzia` (razem ok. 540 MB). Nic nie musisz instalować.
 
 Program do montażu nie jest potrzebny. Bez niego Claude złoży film w ffmpeg.
 
