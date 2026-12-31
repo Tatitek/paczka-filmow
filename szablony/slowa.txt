@@ -1,0 +1,7 @@
+# start | koniec | tekst      (sekundy, kropka zamiast przecinka)
+# gwiazdka na początku = kolor wyróżniony
+0.00 | 0.60 | CHCESZ
+0.60 | 1.20 | *SZYBSZY
+1.20 | 1.90 | KOMPUTER?
+2.10 | 2.80 | POKAŻĘ CI
+2.80 | 3.60 | *TRZY RZECZY

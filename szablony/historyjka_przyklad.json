@@ -1,0 +1,19 @@
+{
+  "tytul": "Miasto, w którym rośniesz od miłych słów",
+  "ujecia": [
+    { "tekst": "W tym mieście rośniesz, gdy powiesz komuś coś *miłego*.", "pora": "dzien", "plan": "szeroki", "na": "zuzia", "strona": 4,
+      "postacie": [ { "kto": "zuzia", "x": -0.6, "obrot": 15, "ruch": "mowi", "skala": [1, 1.7] }, { "kto": "kacper", "x": 1.0, "obrot": -20, "ruch": "macha" }, { "kto": "ola", "x": -2.0, "y": 0.8, "obrot": 20, "ruch": "smieje" } ],
+      "licznik": { "kto": "zuzia", "od": 150, "do": 255, "znak": " cm", "kolor": "zielony" } },
+    { "tekst": "Pan Marek mówi komplementy od *rana*.", "pora": "dzien", "plan": "sredni", "na": "marek", "strona": -15,
+      "postacie": [ { "kto": "marek", "x": 0, "ruch": "macha", "skala": 1.6 }, { "kto": "olek", "x": 1.4, "y": -0.3, "obrot": -25, "ruch": "smieje" } ] },
+    { "tekst": "A ja? Wstydzę się *odezwać*.", "pora": "dzien", "plan": "polzblizenie",
+      "postacie": [ { "kto": "franek", "mina": "smutek", "skala": 0.6 } ],
+      "licznik": { "od": 60, "do": 58, "znak": " cm", "kolor": "czerwony" } },
+    { "tekst": "Wieczorem babcia zgubiła się na *rynku*.", "pora": "wieczor", "plan": "sredni",
+      "postacie": [ { "kto": "babcia", "x": -1.0, "y": 0.2, "do": [0.7, -0.2], "ruch": "idzie", "mina": "strach" } ] },
+    { "tekst": "Powiedziałem: ma pani piękny *uśmiech*!", "pora": "wieczor", "plan": "sredni", "strona": 8,
+      "postacie": [ { "kto": "franek", "x": -0.4, "obrot": 35, "ruch": "mowi", "skala": 0.7 }, { "kto": "babcia", "x": 0.6, "y": 0.1, "obrot": -35, "mina": "usmiech" } ] },
+    { "tekst": "I urosłem ponad całe *miasto*!", "pora": "final", "przerwa": 0.8, "kamera": [ [0.6, -8.5, 1.0], [0, 0, 2.6] ], "ogniskowa": 26,
+      "postacie": [ { "kto": "franek", "x": 0, "y": 1.2, "ruch": "skacze", "skala": [0.7, 3.2] }, { "kto": "zuzia", "x": -1.7, "obrot": 10, "ruch": "skacze" }, { "kto": "marek", "x": 1.7, "obrot": -10, "ruch": "tanczy" }, { "kto": "babcia", "x": -0.8, "y": -0.6, "ruch": "macha" }, { "kto": "kacper", "x": 0.9, "y": -0.6, "ruch": "smieje" } ] }
+  ]
+}

@@ -1,0 +1,24 @@
+TYTUŁ: [roboczy tytuł]
+DLA KOGO: [jaki widz]
+DŁUGOŚĆ: [np. 45 s]      (2,5 słowa = ok. 1 sekunda)
+
+=== FILM Z NAGRANIA ===
+nr | tekst lektora | co widać na ekranie | napis na ekranie
+1 | [Hak: problem widza albo gotowy efekt] | [ ] | [ ]
+2 | [Co widz z tego będzie miał] | [ ] | [ ]
+3 | [Czego potrzebuje, ile to kosztuje] | [ ] | [ ]
+4 | [Krok 1] | [ ] | [ ]
+5 | [Krok 2] | [ ] | [ ]
+6 | [Efekt] | [ ] | [ ]
+7 | [Uwagi i pytanie do widzów] | [ ] | [ ]
+
+=== HISTORYJKA 3D ===
+ZASADA ŚWIATA: [jedna dziwna rzecz, którą widać]
+BOHATER: [kto i dlaczego ma najgorzej]
+nr | tekst lektora | kto i co robi | plan kamery | pora
+1 | [Hak: W tym mieście...] | [ ] | szeroki | dzien
+2 | [Jak ludzie z tym żyją] | [ ] | sredni | dzien
+3 | [Problem bohatera] | [ ] | polzblizenie | dzien
+4 | [Coraz gorzej] | [ ] | [ ] | wieczor
+5 | [Zwrot] | [ ] | zblizenie | ciemno
+6 | [Finał, który pasuje do początku] | [ ] | szeroki | final
