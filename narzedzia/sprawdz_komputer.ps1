@@ -3,10 +3,10 @@
 . (Join-Path $PSScriptRoot "znajdz.ps1")
 function Show-Line($co, $sciezka, $gdyBrak) { if ($sciezka) { "[JEST]  $co  ($sciezka)" } else { "[BRAK]  $co  - $gdyBrak" } }
 "--- POTRZEBNE"
-Show-Line "ffmpeg" (Find-Program ffmpeg -Cicho) "zainstaluj za zgoda uzytkownika: winget install --id Gyan.FFmpeg -e"
-Show-Line "ffprobe" (Find-Program ffprobe -Cicho) "instaluje sie razem z ffmpeg"
+Show-Line "ffmpeg" (Find-Program ffmpeg -Cicho) "uruchom narzedzia\pobierz.ps1 -Co ffmpeg"
+Show-Line "ffprobe" (Find-Program ffprobe -Cicho) "pobiera sie razem z ffmpeg"
 "--- DODATKOWE (bez nich tez zrobisz film)"
-Show-Line "Blender (tylko do historyjek 3D)" (Find-Program Blender -Cicho) "zainstaluj za zgoda uzytkownika: winget install --id BlenderFoundation.Blender -e"
+Show-Line "Blender (tylko do historyjek 3D)" (Find-Program Blender -Cicho) "uruchom narzedzia\pobierz.ps1 -Co blender"
 Show-Line "CapCut" (Find-Program CapCut -Cicho) "niepotrzebny, film zlozy ffmpeg"
 Show-Line "DaVinci Resolve" (Find-Program Resolve -Cicho) "niepotrzebny, film zlozy ffmpeg"
 Show-Line "After Effects" (Find-Program AfterFX -Cicho) "animacje zrobi ffmpeg"

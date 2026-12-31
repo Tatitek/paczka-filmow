@@ -3,6 +3,7 @@
 | Plik | Co robi |
 |---|---|
 | `sprawdz_komputer.ps1` | pokazuje, co jest zainstalowane, a czego brakuje |
+| `pobierz.ps1` | sam pobiera Blendera i ffmpeg do tego folderu, gdy ich brakuje |
 | `sprawdz_film.ps1` | rozmiar, długość, głośność, cisza, czarne miejsca i arkusz klatek |
 | `napisy.ps1` | nakłada napisy z pliku tekstowego i znak wodny |
 | `zamaz.ps1` | zamazuje prywatne miejsca w podanym czasie |

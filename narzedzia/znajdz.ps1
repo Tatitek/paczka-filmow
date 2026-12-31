@@ -10,6 +10,7 @@ function Find-Program([string]$Nazwa, [switch]$Cicho) {
     } elseif ($Nazwa -in 'AfterFX', 'aerender') {
         $m += Get-ChildItem "$env:ProgramFiles\Adobe" -Directory -Filter "Adobe After Effects 20*" -ErrorAction SilentlyContinue | Sort-Object Name -Descending | ForEach-Object { Join-Path $_.FullName "Support Files\$Nazwa.exe" }
     } elseif ($Nazwa -eq 'Blender') {
+        $m += Join-Path $PSScriptRoot "blender\blender.exe"
         $m += Get-ChildItem "$env:ProgramFiles\Blender Foundation" -Directory -Filter "Blender *" -ErrorAction SilentlyContinue | Sort-Object { [version]($_.Name -replace '[^\d.]', '') } -Descending | ForEach-Object { Join-Path $_.FullName "blender.exe" }
     } elseif ($Nazwa -eq 'Resolve') {
         $m += "$env:ProgramFiles\Blackmagic Design\DaVinci Resolve\Resolve.exe"
