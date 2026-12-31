@@ -1,0 +1,13 @@
+{
+  "nazwa": "ja",
+  "fryzura": "franek",
+  "wlosy": "#6B3FA0",
+  "skora": "#F1C7A5",
+  "koszulka": "#1F2937",
+  "spodnie": "#2563EB",
+  "buty": "#FFFFFF",
+  "dodatki": [
+    { "typ": "okulary", "kolor": "#0A0A0A" },
+    { "typ": "plecak", "kolor": "#EF4444", "kolor2": "#7F1D1D" }
+  ]
+}
