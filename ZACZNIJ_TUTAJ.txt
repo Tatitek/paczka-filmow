@@ -33,6 +33,8 @@ HISTORYJKA 3D
 5. Napisz: wymyśl mi historyjkę 3D
    albo podaj swój pomysł, np. "miasto, w którym rośniesz od miłych słów"
 6. Wybierz pomysł. Claude napisze tekst i pokaże obrazki ze scen.
+   Chcesz być bohaterem? Wrzuć screena swojego skina do folderu "postacie"
+   i napisz: zrób bohatera z mojego skina
 7. Nagraj głos telefonem i wrzuć do "Filmy do montażu" albo poproś o głos próbny.
 
 KONIEC (w obu przypadkach)
@@ -46,6 +48,7 @@ CO MOŻESZ PISAĆ
 - "zrób miniaturkę i opis"
 - "przygotuj mi to pod CapCut" albo "pod DaVinci Resolve"
 - "zrób shortsa, który promuje ten film"
+- "zrób bohatera z mojego skina, screen jest w folderze postacie"
 - "zrób mi własną postać z niebieską koszulką i czarnymi włosami"
 - "dodaj scenę w nocy, w której wszyscy tańczą"
 
@@ -55,6 +58,7 @@ WARTO WIEDZIEĆ
 - Obejrzyj cały film i sprawdź, czy nie widać prywatnych rzeczy. Claude może coś przeoczyć.
 - Długie filmy zużywają więcej limitu. Zacznij od czegoś krótkiego.
 - Historyjka 3D renderuje się na Twoim komputerze. Na słabszym potrwa dłużej.
+- Postać ze screena jest podobna, nie identyczna: twarz i fryzura są z paczki.
 - Folder .claude ma kropkę na początku nazwy. Nie zmieniaj jej, bo instrukcje przestaną działać.
 
 ZASADY MOŻESZ ZMIENIĆ

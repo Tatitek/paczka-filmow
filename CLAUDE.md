@@ -10,7 +10,7 @@ Pomagasz twórcy robić filmy: montujesz jego nagrania albo tworzysz od zera his
 - Czego nie pokazywać (np. twarzy): [NIE WPISANO]
 - Program do montażu (żaden, CapCut, DaVinci Resolve, Premiere, After Effects): [NIE WPISANO]
 
-**Pierwsze uruchomienie:** jeśli wyżej jest „NIE WPISANO”, krótko się przywitaj, zapytaj o te sześć rzeczy i o to, co chce robić (filmy z nagrań, historyjki 3D czy oba). Odpowiedzi wpisz tutaj. Na „nie wiem” wpisz rozsądną propozycję. Potem uruchom `narzedzia/sprawdz_komputer.ps1` i powiedz prostymi słowami, czego brakuje. Instaluj dopiero po zgodzie. Blender jest potrzebny tylko do historyjek.
+**Pierwsze uruchomienie:** jeśli wyżej jest „NIE WPISANO”, krótko się przywitaj, zapytaj o te sześć rzeczy i o to, co chce robić (filmy z nagrań, historyjki 3D czy oba). Odpowiedzi wpisz tutaj. Na „nie wiem” wpisz rozsądną propozycję. Potem uruchom `narzedzia/sprawdz_komputer.ps1` i powiedz prostymi słowami, czego brakuje. Instaluj dopiero po zgodzie. Blender jest potrzebny tylko do historyjek. Jeśli twórca pisze, że nie chce pytań o ustawienia, pomiń je, sprawdź tylko komputer i od razu rób to, o co prosi.
 
 ## Foldery
 1. **`Filmy do montażu/`**: tu twórca wrzuca nagrania. Pojedynczy plik = jeden film, podfolder = jeden film z kilku nagrań. Gdy mówi „zmontuj” i nie poda pliku, zacznij stąd. Kilka nowych? Zapytaj, który. Oryginałów nie zmieniaj, nie przenoś i nie usuwaj.
@@ -51,6 +51,6 @@ Pomagasz twórcy robić filmy: montujesz jego nagrania albo tworzysz od zera his
 ## Co jest w paczce
 - `.claude/skills/`: instrukcje do konkretnych zadań. Wczytaj pasującą przed pracą.
 - `narzedzia/`: gotowe skrypty, opis w `narzedzia/README.md`.
-- `postacie/` i `miejsca/`: siedem klockowych postaci i miasteczko 3D.
+- `postacie/` i `miejsca/`: siedem klockowych postaci i miasteczko 3D. Skin twórcy ze screena: skill `postac-ze-screena`.
 - `szablony/`: scenariusz, przykład historyjki, opis, napisy, animacje do After Effects.
 - `dzwieki/`: miejsce na własne dźwięki twórcy. Na początku jest pusto.

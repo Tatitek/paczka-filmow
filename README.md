@@ -16,6 +16,7 @@ Każda wersja robi filmy z nagrań i historyjki 3D. Różni się tylko instrukcj
 ## Co robi
 - **Film z nagrania:** wrzucasz nagranie, piszesz „zmontuj”, a Claude tnie film, dodaje napisy, miniaturkę i opis.
 - **Historyjka 3D:** podajesz pomysł albo prosisz o pomysł, a Claude robi animację z postaciami i miasteczkiem.
+- **Twój skin w historyjce:** wysyłasz screena swojego skina, a Claude robi z niego postać 3D. Bierze kolory, wzory z ubrań i dodatki. Twarz i fryzura są z paczki, więc postać jest podobna, nie identyczna.
 
 ## Czego potrzebujesz
 - Windows 10 lub 11
